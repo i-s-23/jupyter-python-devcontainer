@@ -1,5 +1,5 @@
 # ベースイメージとしてPythonを使用
-FROM python:3.15.2-bookworm
+FROM python:3.15.3-bookworm
 COPY . .
 
 # Jupyter Notebookをインストール
